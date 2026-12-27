@@ -53,3 +53,7 @@ gunicorn app:app -c ./gunicorn.conf.py
 欢迎各种形式的pr >v<
 
 顺便求一波 stars 蟹蟹ww
+
+## 许可证
+
+本项目采用 [MITNC-1.0](./LICENSE)。
